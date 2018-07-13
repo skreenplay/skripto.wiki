@@ -1,7 +1,7 @@
 Writing a plugin for Skripto
 ====
 
-## 1 : First steps
+##  1 : First steps
 
 Skripto plugins are essentially bundled React components.
 In order to bundle correctly, it's best to use the `skripto-plugin` tool, as Skripto has its own way of importing modules (also because there's no easy way to bundle independent React components).
@@ -22,7 +22,7 @@ So first, create a `package.json`
 ```
 Then run `npm i` to install. It's all set to build the plugin, now let's create the actual code.
 
-## 2 : Build the plugin
+##  2 : Build the plugin
 
 In the `src/` folder, create a file named `manifest.json`
 ```
@@ -77,7 +77,7 @@ export class ToolbarItem extends Component {
 The component name is very important, usually the main component for a plugin location is followed by 'Item', like 'ToolbarItem'.
 For the toolbar, it also comes with a second component that opens when the ToolbarItem is clicked, so this is the `ToolbarMenu`
 
-## Coming next :
+##  Coming next :
 
 * A guide as to where to place plugins for specific purposes
 * A list of components and specific config
