@@ -16,7 +16,7 @@ So first, create a `package.json`
     "build": "skripto-plugin build src/ plugin/",
   },
   "dependencies": {
-    "skripto-plugin": "0.0.2"
+    "skripto-plugin": "0.0.3"
   }
 }
 ```
